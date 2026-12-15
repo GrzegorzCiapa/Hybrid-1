@@ -1,0 +1,7 @@
+{
+    "python.defaultInterpreterPath": "${env:USERPROFILE}\\miniconda3\\python.exe",
+    "python.terminal.executeInFileDir": true,
+    "terminal.integrated.env.windows": {
+        "OQS_INSTALL_PATH": "${env:USERPROFILE}\\_oqs"
+    }
+}

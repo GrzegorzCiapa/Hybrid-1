@@ -1,0 +1,27 @@
+{
+ "file": "pool_5q.bin",
+ "bytes": 216384,
+ "sha256_of_file": "68d69eba8779f154f19d03fac05ca8173ca148ecc144fec83cb09d9267499f01",
+ "streams": [
+  {
+   "stream": "S_priv_1",
+   "input_bits": 1154359,
+   "blocks_512": 2254,
+   "output_bytes": 72128
+  },
+  {
+   "stream": "S_priv_2",
+   "input_bits": 1154359,
+   "blocks_512": 2254,
+   "output_bytes": 72128
+  },
+  {
+   "stream": "S_priv_3",
+   "input_bits": 1154359,
+   "blocks_512": 2254,
+   "output_bytes": 72128
+  }
+ ],
+ "order": "strumienie alfabetycznie, w każdym bloki w kolejności pozyskania",
+ "description": "klucz kondycjonowany (jawne dane testowe): SHA-256 z bloków 512 bitów strumieni prywatnych z losowymi rolami. Testy statystyczne nie potwierdzają entropii; operator QPU zna surowe wyniki."
+}

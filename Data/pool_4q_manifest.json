@@ -1,0 +1,21 @@
+{
+ "file": "pool_4q.bin",
+ "bytes": 153536,
+ "sha256_of_file": "27ae6099bc92b24d596c2754c05d69071536e7674b1f1180c897e55882d02509",
+ "streams": [
+  {
+   "stream": "S_priv_1",
+   "input_bits": 1228798,
+   "blocks_512": 2399,
+   "output_bytes": 76768
+  },
+  {
+   "stream": "S_priv_2",
+   "input_bits": 1228798,
+   "blocks_512": 2399,
+   "output_bytes": 76768
+  }
+ ],
+ "order": "strumienie alfabetycznie, w każdym bloki w kolejności pozyskania",
+ "description": "klucz kondycjonowany (jawne dane testowe): SHA-256 z bloków 512 bitów strumieni prywatnych z losowymi rolami. Testy statystyczne nie potwierdzają entropii; operator QPU zna surowe wyniki."
+}

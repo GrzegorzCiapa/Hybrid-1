@@ -1,0 +1,15 @@
+{
+ "file": "pool_3q.bin",
+ "bytes": 75520,
+ "sha256_of_file": "92cb1b3f8d4f5854fecd5e3c6d6392b83eb69696a4de234a8bd50d79d94c2941",
+ "streams": [
+  {
+   "stream": "S_priv_1",
+   "input_bits": 1208805,
+   "blocks_512": 2360,
+   "output_bytes": 75520
+  }
+ ],
+ "order": "strumienie alfabetycznie, w każdym bloki w kolejności pozyskania",
+ "description": "klucz kondycjonowany (jawne dane testowe): SHA-256 z bloków 512 bitów strumieni prywatnych z losowymi rolami. Testy statystyczne nie potwierdzają entropii; operator QPU zna surowe wyniki."
+}

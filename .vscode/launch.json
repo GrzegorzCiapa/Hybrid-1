@@ -1,0 +1,37 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Hybryda 1 – pełny",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${command:python.interpreterPath}",
+            "program": "${workspaceFolder}\\run_hybrid1.py",
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": { "OQS_INSTALL_PATH": "${env:USERPROFILE}\\_oqs" }
+        },
+        {
+            "name": "Hybryda 1 – quick",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${command:python.interpreterPath}",
+            "program": "${workspaceFolder}\\run_hybrid1.py",
+            "args": ["--quick", "--out", "hybrid1_results_quick"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": { "OQS_INSTALL_PATH": "${env:USERPROFILE}\\_oqs" }
+        },
+        {
+            "name": "Hybryda 1 – raport (--report-only)",
+            "type": "debugpy",
+            "request": "launch",
+            "python": "${command:python.interpreterPath}",
+            "program": "${workspaceFolder}\\run_hybrid1.py",
+            "args": ["--report-only"],
+            "cwd": "${workspaceFolder}",
+            "console": "integratedTerminal",
+            "env": { "OQS_INSTALL_PATH": "${env:USERPROFILE}\\_oqs" }
+        }
+    ]
+}

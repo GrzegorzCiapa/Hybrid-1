@@ -1,0 +1,2205 @@
+{
+ "note": "Wszystkie liczby wyliczone z zapisanych danych pomiarowych przez run_analysis.py.",
+ "campaigns": {
+  "A_3q": {
+   "meta": {
+    "campaign": "A_3q",
+    "generated_utc": "2026-12-14T20:03:30.353Z",
+    "analysis_file": "A_3q/analysis.json",
+    "data_dir": "data\\A_3q"
+   },
+   "values": [
+    {
+     "key": "batches_ok",
+     "value": 72,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "batches_planned",
+     "value": 72,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "campaign_manifest.json",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "batches_with_calibration_change",
+     "value": 0,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "P01_QB1",
+     "value": 0.03951388888888889,
+     "unit": "–",
+     "description": "P(0|1) QB1, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB1",
+     "value": 0.001857638888888889,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB2",
+     "value": 0.03429861111111111,
+     "unit": "–",
+     "description": "P(0|1) QB2, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB2",
+     "value": 0.006121527777777778,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB3",
+     "value": 0.024008680555555554,
+     "unit": "–",
+     "description": "P(0|1) QB3, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB3",
+     "value": 0.0028315972222222223,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB4",
+     "value": 0.03189583333333333,
+     "unit": "–",
+     "description": "P(0|1) QB4, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB4",
+     "value": 0.0038263888888888887,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB5",
+     "value": 0.03175,
+     "unit": "–",
+     "description": "P(0|1) QB5, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB5",
+     "value": 0.0049097222222222224,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "ones_H_QB1",
+     "value": 0.48604166666666665,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB1",
+     "value": 0.4815864197530864,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB1",
+     "value": 0.4947018168273807,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB1",
+     "value": 0.481171875,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB2",
+     "value": 0.48494444444444446,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB2",
+     "value": 0.47527314814814814,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB2",
+     "value": 0.48744959494014245,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB2",
+     "value": 0.4859114583333333,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB3",
+     "value": 0.49652083333333336,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB3",
+     "value": 0.4941836419753086,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB3",
+     "value": 0.49394898267297044,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB3",
+     "value": 0.4894114583333333,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB4",
+     "value": 0.4960833333333333,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB4",
+     "value": 0.4802623456790123,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB4",
+     "value": 0.4945598794844909,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB4",
+     "value": 0.48596527777777776,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB5",
+     "value": 0.49430555555555555,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB5",
+     "value": 0.4877191358024691,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB5",
+     "value": 0.49873389322472034,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB5",
+     "value": 0.4865798611111111,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_S_pub",
+     "value": 0.49426168819619376,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_priv_1",
+     "value": 0.49393657372363614,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_ctrl",
+     "value": 0.49347826986155746,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "round_homogeneity_p_below_0_01",
+     "value": 0,
+     "unit": "testy",
+     "description": "spośród 36 par (konfiguracja, kubit)",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB1",
+     "value": 53.15405507446646,
+     "unit": "chi2/df",
+     "description": "p = 2.27e-55, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB2",
+     "value": 68.5560023136347,
+     "unit": "chi2/df",
+     "description": "p = 6.27e-72, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB4",
+     "value": 65.51341795375981,
+     "unit": "chi2/df",
+     "description": "p = 1.18e-68, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB5",
+     "value": 25.61113459752546,
+     "unit": "chi2/df",
+     "description": "p = 6.15e-26, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "qber_total",
+     "value": 0.06728009259259259,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.config_bias"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_pub",
+     "value": 21,
+     "unit": "bloki",
+     "description": "z 100 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_priv_1",
+     "value": 25,
+     "unit": "bloki",
+     "description": "z 100 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_ctrl",
+     "value": 15,
+     "unit": "bloki",
+     "description": "z 100 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB1",
+     "value": 11,
+     "unit": "bloki",
+     "description": "z 50 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB2",
+     "value": 35,
+     "unit": "bloki",
+     "description": "z 50 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB3",
+     "value": 24,
+     "unit": "bloki",
+     "description": "z 100 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB4",
+     "value": 16,
+     "unit": "bloki",
+     "description": "z 50 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB5",
+     "value": 11,
+     "unit": "bloki",
+     "description": "z 50 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "pool_bytes",
+     "value": 75520,
+     "unit": "B",
+     "description": "",
+     "source": {
+      "file": "A_3q/pool_3q.bin",
+      "function": "postprocess.export_pool"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_pub",
+     "value": 0.9801992588825018,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_priv_1",
+     "value": 0.9792742860423889,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_ctrl",
+     "value": 0.9779713891067613,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB1",
+     "value": 0.9800696224202993,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB2",
+     "value": 0.9595806826683856,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB3",
+     "value": 0.9793095794399718,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB4",
+     "value": 0.9796605651533709,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB5",
+     "value": 0.9915980385739357,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_priv_1",
+     "value": 0.012906083891688689,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_ctrl",
+     "value": 0.011978965564705167,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_1~S_ctrl",
+     "value": 0.011320242836357547,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "wall_clock_s",
+     "value": 1401.08,
+     "unit": "s",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "pool_bits_per_s_wall",
+     "value": 431.2102092671368,
+     "unit": "bit/s",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "server_execution_total_s",
+     "value": 1045.398094,
+     "unit": "s",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (timeline)",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "required_bits_per_s",
+     "value": 894.0696716308594,
+     "unit": "bit/s",
+     "description": "96 B / epokę, 10 Gb/s, rotacja co 1 GiB",
+     "source": {
+      "file": "-",
+      "function": "timing.REQUIRED_BITS_PER_S"
+     }
+    }
+   ]
+  },
+  "B_5q": {
+   "meta": {
+    "campaign": "B_5q",
+    "generated_utc": "2026-12-14T20:03:40.887Z",
+    "analysis_file": "B_5q/analysis.json",
+    "data_dir": "data\\B_5q"
+   },
+   "values": [
+    {
+     "key": "batches_ok",
+     "value": 20,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "batches_planned",
+     "value": 20,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "campaign_manifest.json",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "batches_with_calibration_change",
+     "value": 0,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "P01_QB1",
+     "value": 0.039459375,
+     "unit": "–",
+     "description": "P(0|1) QB1, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB1",
+     "value": 0.001940625,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB2",
+     "value": 0.0331484375,
+     "unit": "–",
+     "description": "P(0|1) QB2, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB2",
+     "value": 0.0067140625,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB3",
+     "value": 0.0235484375,
+     "unit": "–",
+     "description": "P(0|1) QB3, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB3",
+     "value": 0.0029859375,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB4",
+     "value": 0.030778125,
+     "unit": "–",
+     "description": "P(0|1) QB4, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB4",
+     "value": 0.0033140625,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB5",
+     "value": 0.0314296875,
+     "unit": "–",
+     "description": "P(0|1) QB5, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB5",
+     "value": 0.0055109375,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "ones_H_QB1",
+     "value": 0.4942,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB1",
+     "value": 0.48082651515151514,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB1",
+     "value": 0.4934747335967407,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB1",
+     "value": 0.48124062500000003,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB2",
+     "value": 0.480525,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB2",
+     "value": 0.4659378787878788,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB2",
+     "value": 0.47766076237981425,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB2",
+     "value": 0.4867828125,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB3",
+     "value": 0.49165,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB3",
+     "value": 0.5032287878787879,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB3",
+     "value": 0.49685496453009853,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB3",
+     "value": 0.48971875,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB4",
+     "value": 0.4955,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB4",
+     "value": 0.4673272727272727,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB4",
+     "value": 0.4780817752536256,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB4",
+     "value": 0.48626796875,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB5",
+     "value": 0.490975,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB5",
+     "value": 0.48302121212121213,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB5",
+     "value": 0.4898805310999438,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB5",
+     "value": 0.487040625,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_S_pub",
+     "value": 0.48706598207316787,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_priv_1",
+     "value": 0.48752077993068016,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_priv_2",
+     "value": 0.48793486255142465,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_priv_3",
+     "value": 0.4869576968689983,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_ctrl",
+     "value": 0.4864734454359519,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "round_homogeneity_p_below_0_01",
+     "value": 0,
+     "unit": "testy",
+     "description": "spośród 20 par (konfiguracja, kubit)",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB1",
+     "value": 74.14163362804041,
+     "unit": "chi2/df",
+     "description": "p = 6.01e-48, df = 3",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB2",
+     "value": 162.18658870106458,
+     "unit": "chi2/df",
+     "description": "p = 3.9e-105, df = 3",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB4",
+     "value": 20.706899859171497,
+     "unit": "chi2/df",
+     "description": "p = 2.07e-13, df = 3",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB5",
+     "value": 284.335168672553,
+     "unit": "chi2/df",
+     "description": "p = 1.38e-184, df = 3",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "qber_total",
+     "value": 0.12548560606060605,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.config_bias"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_pub",
+     "value": 56,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_priv_1",
+     "value": 48,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_priv_2",
+     "value": 48,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_priv_3",
+     "value": 50,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_ctrl",
+     "value": 55,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB1",
+     "value": 35,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB2",
+     "value": 76,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB3",
+     "value": 17,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB4",
+     "value": 91,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB5",
+     "value": 54,
+     "unit": "bloki",
+     "description": "z 96 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "pool_bytes",
+     "value": 216384,
+     "unit": "B",
+     "description": "",
+     "source": {
+      "file": "B_5q/pool_5q.bin",
+      "function": "postprocess.export_pool"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_pub",
+     "value": 0.9597881247389881,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_priv_1",
+     "value": 0.9610648093954052,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_priv_2",
+     "value": 0.9622281862145653,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_priv_3",
+     "value": 0.9594843190602272,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_ctrl",
+     "value": 0.9581264842208177,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB1",
+     "value": 0.9778837476058799,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB2",
+     "value": 0.9336370424078749,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB3",
+     "value": 0.987520547845728,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB4",
+     "value": 0.9347975585934538,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB5",
+     "value": 0.967707223479998,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_priv_1",
+     "value": -0.001740864194798114,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_priv_2",
+     "value": -0.0023920478036153735,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_priv_3",
+     "value": -0.001978113618429418,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_ctrl",
+     "value": -0.004564025197961156,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_1~S_priv_2",
+     "value": -0.0015430994610898033,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_1~S_priv_3",
+     "value": -0.00472996852675693,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_1~S_ctrl",
+     "value": -0.0028419663508317343,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_2~S_priv_3",
+     "value": -0.0031063565121566433,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_2~S_ctrl",
+     "value": -0.0019561055596353993,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_3~S_ctrl",
+     "value": -0.0024356214456810405,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "wall_clock_s",
+     "value": 1149.59,
+     "unit": "s",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "pool_bits_per_s_wall",
+     "value": 1505.8168564444716,
+     "unit": "bit/s",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "server_execution_total_s",
+     "value": 1062.288637,
+     "unit": "s",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (timeline)",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "required_bits_per_s",
+     "value": 894.0696716308594,
+     "unit": "bit/s",
+     "description": "96 B / epokę, 10 Gb/s, rotacja co 1 GiB",
+     "source": {
+      "file": "-",
+      "function": "timing.REQUIRED_BITS_PER_S"
+     }
+    }
+   ]
+  },
+  "C_4q": {
+   "meta": {
+    "campaign": "C_4q",
+    "generated_utc": "2026-12-14T20:03:56.272Z",
+    "analysis_file": "C_4q/analysis.json",
+    "data_dir": "data\\C_4q"
+   },
+   "values": [
+    {
+     "key": "batches_ok",
+     "value": 40,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "batches_planned",
+     "value": 40,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "campaign_manifest.json",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "batches_with_calibration_change",
+     "value": 0,
+     "unit": "paczki",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "load.load_campaign_data"
+     }
+    },
+    {
+     "key": "P01_QB1",
+     "value": 0.03962291666666667,
+     "unit": "–",
+     "description": "P(0|1) QB1, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB1",
+     "value": 0.0019333333333333333,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB2",
+     "value": 0.03363125,
+     "unit": "–",
+     "description": "P(0|1) QB2, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB2",
+     "value": 0.00649375,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB3",
+     "value": 0.0240453125,
+     "unit": "–",
+     "description": "P(0|1) QB3, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB3",
+     "value": 0.002834375,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB4",
+     "value": 0.03165625,
+     "unit": "–",
+     "description": "P(0|1) QB4, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB4",
+     "value": 0.003525,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P01_QB5",
+     "value": 0.031641666666666665,
+     "unit": "–",
+     "description": "P(0|1) QB5, łącznie po konfiguracjach",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "P10_QB5",
+     "value": 0.00545625,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (B_k)",
+      "function": "readout.pooled_marginals"
+     }
+    },
+    {
+     "key": "ones_H_QB1",
+     "value": 0.48738333333333334,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB1",
+     "value": 0.48465098039215687,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB1",
+     "value": 0.4976918359483119,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB1",
+     "value": 0.48115520833333336,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB2",
+     "value": 0.48515,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB2",
+     "value": 0.4689,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB2",
+     "value": 0.47971153001261624,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB2",
+     "value": 0.48643125,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB3",
+     "value": 0.4991625,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB3",
+     "value": 0.5001970588235294,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB3",
+     "value": 0.4967106066253363,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB3",
+     "value": 0.48939453125,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB4",
+     "value": 0.49415,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB4",
+     "value": 0.47808039215686277,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB4",
+     "value": 0.49048023092977044,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB4",
+     "value": 0.48593437500000003,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_H_QB5",
+     "value": 0.48891666666666667,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_all_QB5",
+     "value": 0.48222156862745097,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_EQ_accepted_QB5",
+     "value": 0.4905176215869452,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_pred_readout_QB5",
+     "value": 0.4869072916666667,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "pipeline._pooled_bias"
+     }
+    },
+    {
+     "key": "ones_S_pub",
+     "value": 0.4912719584504532,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_priv_1",
+     "value": 0.49160805925790896,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_priv_2",
+     "value": 0.49095783033501034,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "ones_S_ctrl",
+     "value": 0.49166990831690804,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz + roles_seed_reveal.json",
+      "function": "bias.role_stream_ones"
+     }
+    },
+    {
+     "key": "round_homogeneity_p_below_0_01",
+     "value": 2,
+     "unit": "testy",
+     "description": "spośród 32 par (konfiguracja, kubit)",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB1",
+     "value": 31.705300857155237,
+     "unit": "chi2/df",
+     "description": "p = 2.04e-32, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB2",
+     "value": 33.00242935407634,
+     "unit": "chi2/df",
+     "description": "p = 8.45e-34, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB4",
+     "value": 202.37999569950247,
+     "unit": "chi2/df",
+     "description": "p = 1.59e-216, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "between_config_dispersion_QB5",
+     "value": 67.28936192769817,
+     "unit": "chi2/df",
+     "description": "p = 1.45e-70, df = 5",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.configuration_effects"
+     }
+    },
+    {
+     "key": "qber_total",
+     "value": 0.09647205882352941,
+     "unit": "udział",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "bias.config_bias"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_pub",
+     "value": 34,
+     "unit": "bloki",
+     "description": "z 102 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_priv_1",
+     "value": 30,
+     "unit": "bloki",
+     "description": "z 102 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_priv_2",
+     "value": 28,
+     "unit": "bloki",
+     "description": "z 102 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_ctrl",
+     "value": 28,
+     "unit": "bloki",
+     "description": "z 102 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB1",
+     "value": 13,
+     "unit": "bloki",
+     "description": "z 76 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB2",
+     "value": 66,
+     "unit": "bloki",
+     "description": "z 76 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB3",
+     "value": 14,
+     "unit": "bloki",
+     "description": "z 102 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB4",
+     "value": 37,
+     "unit": "bloki",
+     "description": "z 76 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "block12000_rejected_S_QB5",
+     "value": 32,
+     "unit": "bloki",
+     "description": "z 76 bloków",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "blocks.block_report"
+     }
+    },
+    {
+     "key": "pool_bytes",
+     "value": 153536,
+     "unit": "B",
+     "description": "",
+     "source": {
+      "file": "C_4q/pool_4q.bin",
+      "function": "postprocess.export_pool"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_pub",
+     "value": 0.9717426638954202,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_priv_1",
+     "value": 0.9726939117121528,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_priv_2",
+     "value": 0.9708541722221011,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_ctrl",
+     "value": 0.9728690282481336,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB1",
+     "value": 0.9895064684260533,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB2",
+     "value": 0.9389043872847385,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB3",
+     "value": 0.987213134381137,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB4",
+     "value": 0.968994387384115,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "Hmin_MCV_S_QB5",
+     "value": 0.9691048373029945,
+     "unit": "bit/bit",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "entropy.mcv"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_priv_1",
+     "value": -0.006115095790906686,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_priv_2",
+     "value": -0.006527063495523861,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_pub~S_ctrl",
+     "value": -0.005520301809174349,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_1~S_priv_2",
+     "value": -0.005533082611604025,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_1~S_ctrl",
+     "value": -0.006490757557078303,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "pearson_S_priv_2~S_ctrl",
+     "value": -0.0061234615221943565,
+     "unit": "–",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz",
+      "function": "correlations.pearson_matrix"
+     }
+    },
+    {
+     "key": "wall_clock_s",
+     "value": 1213.012,
+     "unit": "s",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "pool_bits_per_s_wall",
+     "value": 1012.5934450772128,
+     "unit": "bit/s",
+     "description": "",
+     "source": {
+      "file": "acquisition_log.csv",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "server_execution_total_s",
+     "value": 1095.884609,
+     "unit": "s",
+     "description": "",
+     "source": {
+      "file": "batch_*.json.gz (timeline)",
+      "function": "timing.timing_report"
+     }
+    },
+    {
+     "key": "required_bits_per_s",
+     "value": 894.0696716308594,
+     "unit": "bit/s",
+     "description": "96 B / epokę, 10 Gb/s, rotacja co 1 GiB",
+     "source": {
+      "file": "-",
+      "function": "timing.REQUIRED_BITS_PER_S"
+     }
+    }
+   ]
+  }
+ }
+}
